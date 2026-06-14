@@ -1,3 +1,3 @@
 # Testes
 
-Teste de integração realizado com sucesso.
+Teste de integração realizado com sucesso
